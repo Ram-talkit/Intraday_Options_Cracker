@@ -1,2 +1,2 @@
-// minimal service worker
+// service worker (minimal)
 self.addEventListener('fetch', ()=>{});
